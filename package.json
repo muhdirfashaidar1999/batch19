@@ -5,11 +5,13 @@
   "main": "index.js",
 
   
-    "scripts": {
+
+  "scripts": {
     "test": "mocha test --timeout 30000",
-    "report-mochawesome": "mocha test --timeout 30000 --reporter mochawesome --reporter-options reportDir=reports,reportFilename=automation-report,html=true,json=false",
+    "report-mochawesome": "mocha test --timeout 30000 --reporter mochawesome --reporter-options reportDir=reports,reportFilename=mochawesome-report,html=true,json=false",
     "report-simple-html": "mocha test --timeout 30000 --reporter mocha-simple-html-reporter --reporter-options output=reports/report.html"
-    },
+  },
+
 
 
   "keywords": [],
